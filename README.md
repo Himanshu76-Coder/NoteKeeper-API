@@ -190,7 +190,7 @@ CREATE TABLE notes (
 
 **1. Clone the repository**
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Himanshu76-Coder/NoteKeeper-API.git
 cd NoteKeeper-API
 ```
 
@@ -299,6 +299,6 @@ This project demonstrates the following backend skills:
 
 ## Author
 
-**Your Name**
+**Himanshu Kumavat**
 
-GitHub: [github.com/yourusername](https://github.com/yourusername)
+GitHub: https://github.com/Himanshu76-Coder
